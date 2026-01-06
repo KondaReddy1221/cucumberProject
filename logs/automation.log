@@ -1,0 +1,410 @@
+[2026-01-05 17:23:16] INFO  Log - ===== START SCENARIO: User creates an account with valid credentials =====
+[2026-01-05 17:23:20] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:23:20] INFO  Log - [STEP START] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:23:20.733 => driver=ChromeDriver email=null
+[2026-01-05 17:23:21] INFO  Log - [STEP END] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:23:21.122
+[2026-01-05 17:23:21] INFO  Log - [STEP START] the_User_Enters_The_Following_Details @ 2026-01-05 17:23:21.127 => driver=ChromeDriver email=null
+[2026-01-05 17:23:21] INFO  Log - [STEP END] the_User_Enters_The_Following_Details @ 2026-01-05 17:23:21.787
+[2026-01-05 17:23:21] INFO  Log - [STEP START] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:23:21.792 => driver=ChromeDriver email=rdmxlz1127@example.com
+[2026-01-05 17:23:21] INFO  Log - [STEP END] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:23:21.863
+[2026-01-05 17:23:21] INFO  Log - [STEP START] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:23:21.863 => driver=ChromeDriver email=rdmxlz1127@example.com
+[2026-01-05 17:23:21] INFO  Log - [STEP END] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:23:21.931
+[2026-01-05 17:23:21] INFO  Log - [STEP START] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:23:21.931 => driver=ChromeDriver email=rdmxlz1127@example.com
+[2026-01-05 17:23:22] INFO  Log - [STEP END] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:23:22.766
+[2026-01-05 17:23:22] INFO  Log - [STEP START] the_User_Account_Should_Be_Created_Successfully @ 2026-01-05 17:23:22.766 => driver=ChromeDriver email=rdmxlz1127@example.com
+[2026-01-05 17:23:22] INFO  Log - [STEP END] the_User_Account_Should_Be_Created_Successfully @ 2026-01-05 17:23:22.804
+[2026-01-05 17:23:22] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/register - [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:23:22] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/register - [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:23:23] INFO  Log - ===== END SCENARIO =====
+[2026-01-05 17:23:23] INFO  Log - ===== START SCENARIO: user creates an account with invalid email =====
+[2026-01-05 17:23:24] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:23:24] INFO  Log - [STEP START] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:23:24.956 => driver=ChromeDriver email=rdmxlz1127@example.com
+[2026-01-05 17:23:25] INFO  Log - [STEP END] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:23:25.282
+[2026-01-05 17:23:25] INFO  Log - [STEP START] the_User_Enters_The_Following_Details @ 2026-01-05 17:23:25.282 => driver=ChromeDriver email=rdmxlz1127@example.com
+[2026-01-05 17:23:25] INFO  Log - [STEP END] the_User_Enters_The_Following_Details @ 2026-01-05 17:23:25.934
+[2026-01-05 17:23:25] INFO  Log - [STEP START] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:23:25.934 => driver=ChromeDriver email=invalid-email
+[2026-01-05 17:23:25] INFO  Log - [STEP END] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:23:25.993
+[2026-01-05 17:23:25] INFO  Log - [STEP START] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:23:25.993 => driver=ChromeDriver email=invalid-email
+[2026-01-05 17:23:26] INFO  Log - [STEP END] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:23:26.051
+[2026-01-05 17:23:26] INFO  Log - [STEP START] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:23:26.051 => driver=ChromeDriver email=invalid-email
+[2026-01-05 17:23:26] INFO  Log - [STEP END] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:23:26.129
+[2026-01-05 17:23:26] INFO  Log - [STEP START] user_should_see_error_message @ 2026-01-05 17:23:26.130 => driver=ChromeDriver email=invalid-email
+[2026-01-05 17:24:06] INFO  Log - [STEP END] user_should_see_error_message @ 2026-01-05 17:24:06.277
+[2026-01-05 17:24:06] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/register - [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:24:06] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/register - [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:24:06] INFO  Log - ===== END SCENARIO =====
+[2026-01-05 17:24:06] INFO  Log - ===== START SCENARIO: Successful login after registering valid credentials =====
+[2026-01-05 17:24:07] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:24:08] INFO  Log - [STEP START] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:24:08.298 => driver=ChromeDriver email=invalid-email
+[2026-01-05 17:24:08] INFO  Log - [STEP END] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:24:08.696
+[2026-01-05 17:24:08] INFO  Log - [STEP START] the_User_Enters_The_Following_Details @ 2026-01-05 17:24:08.697 => driver=ChromeDriver email=invalid-email
+[2026-01-05 17:24:09] INFO  Log - [STEP END] the_User_Enters_The_Following_Details @ 2026-01-05 17:24:09.283
+[2026-01-05 17:24:09] INFO  Log - [STEP START] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:24:09.284 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:24:09] INFO  Log - [STEP END] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:24:09.341
+[2026-01-05 17:24:09] INFO  Log - [STEP START] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:24:09.341 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:24:09] INFO  Log - [STEP END] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:24:09.401
+[2026-01-05 17:24:09] INFO  Log - [STEP START] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:24:09.402 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:24:10] INFO  Log - [STEP END] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:24:10.097
+[2026-01-05 17:24:10] INFO  Log - [STEP START] the_User_Account_Should_Be_Created_Successfully @ 2026-01-05 17:24:10.098 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:24:10] INFO  Log - [STEP END] the_User_Account_Should_Be_Created_Successfully @ 2026-01-05 17:24:10.135
+[2026-01-05 17:24:10] INFO  Log - [STEP START] user_clicks_logout @ 2026-01-05 17:24:10.135 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:12] INFO  Log - [STEP END] user_clicks_logout @ 2026-01-05 17:25:12.249
+[2026-01-05 17:25:12] INFO  Log - [STEP START] user_should_be_logged_out @ 2026-01-05 17:25:12.250 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:12] INFO  Log - [STEP END] user_should_be_logged_out @ 2026-01-05 17:25:12.275
+[2026-01-05 17:25:12] INFO  Log - [STEP START] userFirstClickOnMyAccount @ 2026-01-05 17:25:12.275 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:12] INFO  Log - [STEP END] userFirstClickOnMyAccount @ 2026-01-05 17:25:12.335
+[2026-01-05 17:25:12] INFO  Log - [STEP START] user_Click_On_LoginOption @ 2026-01-05 17:25:12.335 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:12] INFO  Log - [STEP END] user_Click_On_LoginOption @ 2026-01-05 17:25:12.580
+[2026-01-05 17:25:12] INFO  Log - [STEP START] user_enters_email_and_password @ 2026-01-05 17:25:12.582 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:12] INFO  login - Test Step: enterEmail + enterPassword
+[2026-01-05 17:25:12] INFO  LoginPage - Entering email: tplcud48697@example.com
+[2026-01-05 17:25:12] INFO  login - Email & password entry done (email=tplcud48697@example.com)
+[2026-01-05 17:25:12] INFO  Log - [STEP END] user_enters_email_and_password @ 2026-01-05 17:25:12.754
+[2026-01-05 17:25:12] INFO  Log - [STEP START] user_clicks_login @ 2026-01-05 17:25:12.754 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:12] INFO  LoginPage - Clicking Login button
+[2026-01-05 17:25:13] INFO  Log - [STEP END] user_clicks_login @ 2026-01-05 17:25:13.569
+[2026-01-05 17:25:13] INFO  Log - [STEP START] user_should_be_logged_in @ 2026-01-05 17:25:13.570 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:13] INFO  Log - [STEP END] user_should_be_logged_in @ 2026-01-05 17:25:13.597
+[2026-01-05 17:25:13] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/register - [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:25:13] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/register - [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:25:13] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/login - [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:25:13] INFO  Log - ===== END SCENARIO =====
+[2026-01-05 17:25:13] INFO  Log - ===== START SCENARIO: Login with invalid credentials =====
+[2026-01-05 17:25:14] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:25:15] INFO  Log - [STEP START] userFirstClickOnMyAccount @ 2026-01-05 17:25:15.609 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:15] INFO  Log - [STEP END] userFirstClickOnMyAccount @ 2026-01-05 17:25:15.702
+[2026-01-05 17:25:15] INFO  Log - [STEP START] user_Click_On_LoginOption @ 2026-01-05 17:25:15.702 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:15] INFO  Log - [STEP END] user_Click_On_LoginOption @ 2026-01-05 17:25:15.919
+[2026-01-05 17:25:15] INFO  Log - [STEP START] user_enters_email_and_password @ 2026-01-05 17:25:15.920 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:15] INFO  login - Test Step: enterEmail + enterPassword
+[2026-01-05 17:25:15] INFO  LoginPage - Entering email: km@gmail.com
+[2026-01-05 17:25:16] INFO  login - Email & password entry done (email=km@gmail.com)
+[2026-01-05 17:25:16] INFO  Log - [STEP END] user_enters_email_and_password @ 2026-01-05 17:25:16.100
+[2026-01-05 17:25:16] INFO  Log - [STEP START] user_clicks_login @ 2026-01-05 17:25:16.101 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:16] INFO  LoginPage - Clicking Login button
+[2026-01-05 17:25:16] INFO  Log - [STEP END] user_clicks_login @ 2026-01-05 17:25:16.170
+[2026-01-05 17:25:16] INFO  Log - [STEP START] user_should_see_error_message @ 2026-01-05 17:25:16.171 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:16] INFO  Log - [STEP END] user_should_see_error_message @ 2026-01-05 17:25:16.579
+[2026-01-05 17:25:16] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/login - [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:25:16] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/login - [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq)
+[2026-01-05 17:25:16] INFO  Log - ===== END SCENARIO =====
+[2026-01-05 17:25:16] INFO  Log - ===== START SCENARIO: Login with blank email and password =====
+[2026-01-05 17:25:17] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:25:18] INFO  Log - [STEP START] userFirstClickOnMyAccount @ 2026-01-05 17:25:18.234 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:18] INFO  Log - [STEP END] userFirstClickOnMyAccount @ 2026-01-05 17:25:18.326
+[2026-01-05 17:25:18] INFO  Log - [STEP START] user_Click_On_LoginOption @ 2026-01-05 17:25:18.327 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:18] INFO  Log - [STEP END] user_Click_On_LoginOption @ 2026-01-05 17:25:18.571
+[2026-01-05 17:25:18] INFO  Log - [STEP START] user_enters_email_and_password @ 2026-01-05 17:25:18.573 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:18] INFO  login - Test Step: enterEmail + enterPassword
+[2026-01-05 17:25:18] INFO  LoginPage - Entering email: 
+[2026-01-05 17:25:18] INFO  login - Email & password entry done (email=)
+[2026-01-05 17:25:18] INFO  Log - [STEP END] user_enters_email_and_password @ 2026-01-05 17:25:18.739
+[2026-01-05 17:25:18] INFO  Log - [STEP START] user_clicks_login @ 2026-01-05 17:25:18.741 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:18] INFO  LoginPage - Clicking Login button
+[2026-01-05 17:25:18] INFO  Log - [STEP END] user_clicks_login @ 2026-01-05 17:25:18.825
+[2026-01-05 17:25:18] INFO  Log - [STEP START] user_should_see_error_message @ 2026-01-05 17:25:18.827 => driver=ChromeDriver email=tplcud48697@example.com
+[2026-01-05 17:25:19] INFO  Log - [STEP END] user_should_see_error_message @ 2026-01-05 17:25:19.908
+[2026-01-05 17:25:19] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/login - [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:25:19] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/login - [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:25:20] INFO  Log - ===== END SCENARIO =====
+[2026-01-05 17:32:26] INFO  Log - ===== START SCENARIO: User creates an account with valid credentials =====
+[2026-01-05 17:32:29] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:32:30] INFO  Log - [STEP START] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:32:30.356 => driver=ChromeDriver email=null
+[2026-01-05 17:32:30] INFO  Log - [STEP END] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:32:30.769
+[2026-01-05 17:32:30] INFO  Log - [STEP START] the_User_Enters_The_Following_Details @ 2026-01-05 17:32:30.772 => driver=ChromeDriver email=null
+[2026-01-05 17:32:31] INFO  Log - [STEP END] the_User_Enters_The_Following_Details @ 2026-01-05 17:32:31.445
+[2026-01-05 17:32:31] INFO  Log - [STEP START] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:32:31.445 => driver=ChromeDriver email=mgezkh50772@example.com
+[2026-01-05 17:32:31] INFO  Log - [STEP END] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:32:31.508
+[2026-01-05 17:32:31] INFO  Log - [STEP START] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:32:31.508 => driver=ChromeDriver email=mgezkh50772@example.com
+[2026-01-05 17:32:31] INFO  Log - [STEP END] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:32:31.567
+[2026-01-05 17:32:31] INFO  Log - [STEP START] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:32:31.567 => driver=ChromeDriver email=mgezkh50772@example.com
+[2026-01-05 17:32:32] INFO  Log - [STEP END] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:32:32.369
+[2026-01-05 17:32:32] INFO  Log - [STEP START] the_User_Account_Should_Be_Created_Successfully @ 2026-01-05 17:32:32.371 => driver=ChromeDriver email=mgezkh50772@example.com
+[2026-01-05 17:32:32] INFO  Log - [STEP END] the_User_Account_Should_Be_Created_Successfully @ 2026-01-05 17:32:32.410
+[2026-01-05 17:32:32] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/register - [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:32:32] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/register - [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:32:32] INFO  Log - ===== END SCENARIO =====
+[2026-01-05 17:32:32] INFO  Log - ===== START SCENARIO: user creates an account with invalid email =====
+[2026-01-05 17:32:33] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:32:34] INFO  Log - [STEP START] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:32:34.313 => driver=ChromeDriver email=mgezkh50772@example.com
+[2026-01-05 17:32:34] INFO  Log - [STEP END] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:32:34.980
+[2026-01-05 17:32:34] INFO  Log - [STEP START] the_User_Enters_The_Following_Details @ 2026-01-05 17:32:34.980 => driver=ChromeDriver email=mgezkh50772@example.com
+[2026-01-05 17:32:35] INFO  Log - [STEP END] the_User_Enters_The_Following_Details @ 2026-01-05 17:32:35.587
+[2026-01-05 17:32:35] INFO  Log - [STEP START] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:32:35.587 => driver=ChromeDriver email=invalid-email
+[2026-01-05 17:32:35] INFO  Log - [STEP END] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:32:35.653
+[2026-01-05 17:32:35] INFO  Log - [STEP START] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:32:35.653 => driver=ChromeDriver email=invalid-email
+[2026-01-05 17:32:35] INFO  Log - [STEP END] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:32:35.716
+[2026-01-05 17:32:35] INFO  Log - [STEP START] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:32:35.716 => driver=ChromeDriver email=invalid-email
+[2026-01-05 17:32:35] INFO  Log - [STEP END] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:32:35.792
+[2026-01-05 17:32:35] INFO  Log - [STEP START] user_should_see_error_message @ 2026-01-05 17:32:35.793 => driver=ChromeDriver email=invalid-email
+[2026-01-05 17:33:15] INFO  Log - [STEP END] user_should_see_error_message @ 2026-01-05 17:33:15.924
+[2026-01-05 17:33:15] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/register - [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:33:15] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/register - [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:33:16] INFO  Log - ===== END SCENARIO =====
+[2026-01-05 17:33:16] INFO  Log - ===== START SCENARIO: Successful login after registering valid credentials =====
+[2026-01-05 17:33:17] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:33:18] INFO  Log - [STEP START] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:33:18.004 => driver=ChromeDriver email=invalid-email
+[2026-01-05 17:33:18] INFO  Log - [STEP END] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:33:18.981
+[2026-01-05 17:33:18] INFO  Log - [STEP START] the_User_Enters_The_Following_Details @ 2026-01-05 17:33:18.981 => driver=ChromeDriver email=invalid-email
+[2026-01-05 17:33:19] INFO  Log - [STEP END] the_User_Enters_The_Following_Details @ 2026-01-05 17:33:19.558
+[2026-01-05 17:33:19] INFO  Log - [STEP START] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:33:19.558 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:33:19] INFO  Log - [STEP END] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:33:19.615
+[2026-01-05 17:33:19] INFO  Log - [STEP START] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:33:19.615 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:33:19] INFO  Log - [STEP END] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:33:19.673
+[2026-01-05 17:33:19] INFO  Log - [STEP START] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:33:19.673 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:33:20] INFO  Log - [STEP END] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:33:20.426
+[2026-01-05 17:33:20] INFO  Log - [STEP START] the_User_Account_Should_Be_Created_Successfully @ 2026-01-05 17:33:20.427 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:33:20] INFO  Log - [STEP END] the_User_Account_Should_Be_Created_Successfully @ 2026-01-05 17:33:20.459
+[2026-01-05 17:33:20] INFO  Log - [STEP START] user_clicks_logout @ 2026-01-05 17:33:20.460 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:22] INFO  Log - [STEP END] user_clicks_logout @ 2026-01-05 17:34:22.150
+[2026-01-05 17:34:22] INFO  Log - [STEP START] user_should_be_logged_out @ 2026-01-05 17:34:22.151 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:22] INFO  Log - [STEP END] user_should_be_logged_out @ 2026-01-05 17:34:22.173
+[2026-01-05 17:34:22] INFO  Log - [STEP START] userFirstClickOnMyAccount @ 2026-01-05 17:34:22.174 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:22] INFO  Log - [STEP END] userFirstClickOnMyAccount @ 2026-01-05 17:34:22.239
+[2026-01-05 17:34:22] INFO  Log - [STEP START] user_Click_On_LoginOption @ 2026-01-05 17:34:22.240 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:22] INFO  Log - [STEP END] user_Click_On_LoginOption @ 2026-01-05 17:34:22.443
+[2026-01-05 17:34:22] INFO  Log - [STEP START] user_enters_email_and_password @ 2026-01-05 17:34:22.445 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:22] INFO  login - Test Step: enterEmail + enterPassword
+[2026-01-05 17:34:22] INFO  LoginPage - Entering email: ncrjky98981@example.com
+[2026-01-05 17:34:22] INFO  login - Email & password entry done (email=ncrjky98981@example.com)
+[2026-01-05 17:34:22] INFO  Log - [STEP END] user_enters_email_and_password @ 2026-01-05 17:34:22.603
+[2026-01-05 17:34:22] INFO  Log - [STEP START] user_clicks_login @ 2026-01-05 17:34:22.603 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:22] INFO  LoginPage - Clicking Login button
+[2026-01-05 17:34:22] INFO  Log - [STEP END] user_clicks_login @ 2026-01-05 17:34:22.670
+[2026-01-05 17:34:22] INFO  Log - [STEP START] user_should_be_logged_in @ 2026-01-05 17:34:22.670 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:23] INFO  Log - [STEP END] user_should_be_logged_in @ 2026-01-05 17:34:23.356
+[2026-01-05 17:34:23] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/register - [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:34:23] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/register - [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:34:23] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/login - [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:34:23] INFO  Log - ===== END SCENARIO =====
+[2026-01-05 17:34:23] INFO  Log - ===== START SCENARIO: Login with invalid credentials =====
+[2026-01-05 17:34:24] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:34:25] INFO  Log - [STEP START] userFirstClickOnMyAccount @ 2026-01-05 17:34:25.098 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:25] INFO  Log - [STEP END] userFirstClickOnMyAccount @ 2026-01-05 17:34:25.197
+[2026-01-05 17:34:25] INFO  Log - [STEP START] user_Click_On_LoginOption @ 2026-01-05 17:34:25.197 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:25] INFO  Log - [STEP END] user_Click_On_LoginOption @ 2026-01-05 17:34:25.416
+[2026-01-05 17:34:25] INFO  Log - [STEP START] user_enters_email_and_password @ 2026-01-05 17:34:25.417 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:25] INFO  login - Test Step: enterEmail + enterPassword
+[2026-01-05 17:34:25] INFO  LoginPage - Entering email: km@gmail.com
+[2026-01-05 17:34:25] INFO  login - Email & password entry done (email=km@gmail.com)
+[2026-01-05 17:34:25] INFO  Log - [STEP END] user_enters_email_and_password @ 2026-01-05 17:34:25.588
+[2026-01-05 17:34:25] INFO  Log - [STEP START] user_clicks_login @ 2026-01-05 17:34:25.588 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:25] INFO  LoginPage - Clicking Login button
+[2026-01-05 17:34:25] INFO  Log - [STEP END] user_clicks_login @ 2026-01-05 17:34:25.998
+[2026-01-05 17:34:25] INFO  Log - [STEP START] user_should_see_error_message @ 2026-01-05 17:34:25.999 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:26] INFO  Log - [STEP END] user_should_see_error_message @ 2026-01-05 17:34:26.033
+[2026-01-05 17:34:26] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/login - [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:34:26] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/login - [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq)
+[2026-01-05 17:34:26] INFO  Log - ===== END SCENARIO =====
+[2026-01-05 17:34:26] INFO  Log - ===== START SCENARIO: Login with blank email and password =====
+[2026-01-05 17:34:26] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:34:27] INFO  Log - [STEP START] userFirstClickOnMyAccount @ 2026-01-05 17:34:27.583 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:27] INFO  Log - [STEP END] userFirstClickOnMyAccount @ 2026-01-05 17:34:27.683
+[2026-01-05 17:34:27] INFO  Log - [STEP START] user_Click_On_LoginOption @ 2026-01-05 17:34:27.684 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:27] INFO  Log - [STEP END] user_Click_On_LoginOption @ 2026-01-05 17:34:27.915
+[2026-01-05 17:34:27] INFO  Log - [STEP START] user_enters_email_and_password @ 2026-01-05 17:34:27.916 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:27] INFO  login - Test Step: enterEmail + enterPassword
+[2026-01-05 17:34:27] INFO  LoginPage - Entering email: 
+[2026-01-05 17:34:28] INFO  login - Email & password entry done (email=)
+[2026-01-05 17:34:28] INFO  Log - [STEP END] user_enters_email_and_password @ 2026-01-05 17:34:28.069
+[2026-01-05 17:34:28] INFO  Log - [STEP START] user_clicks_login @ 2026-01-05 17:34:28.069 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:28] INFO  LoginPage - Clicking Login button
+[2026-01-05 17:34:28] INFO  Log - [STEP END] user_clicks_login @ 2026-01-05 17:34:28.136
+[2026-01-05 17:34:28] INFO  Log - [STEP START] user_should_see_error_message @ 2026-01-05 17:34:28.136 => driver=ChromeDriver email=ncrjky98981@example.com
+[2026-01-05 17:34:28] INFO  Log - [STEP END] user_should_see_error_message @ 2026-01-05 17:34:28.904
+[2026-01-05 17:34:28] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/login - [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:34:28] WARN  BrowserUtils - BROWSER LOG: FINE - https://tutorialsninja.com/demo/index.php?route=account/login - [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
+[2026-01-05 17:34:29] INFO  Log - ===== END SCENARIO =====
+[2026-01-05 17:42:14] INFO  Log - ===== START SCENARIO: User creates an account with valid credentials =====
+[2026-01-05 17:42:17] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:42:18] INFO  Log - [STEP START] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:42:18.359 => driver=EdgeDriver email=null
+[2026-01-05 17:42:18] INFO  Log - [STEP END] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:42:18.718
+[2026-01-05 17:42:18] INFO  Log - [STEP START] the_User_Enters_The_Following_Details @ 2026-01-05 17:42:18.726 => driver=EdgeDriver email=null
+[2026-01-05 17:42:19] INFO  Log - [STEP END] the_User_Enters_The_Following_Details @ 2026-01-05 17:42:19.384
+[2026-01-05 17:42:19] INFO  Log - [STEP START] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:42:19.384 => driver=EdgeDriver email=nneobm38726@example.com
+[2026-01-05 17:42:19] INFO  Log - [STEP END] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:42:19.443
+[2026-01-05 17:42:19] INFO  Log - [STEP START] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:42:19.443 => driver=EdgeDriver email=nneobm38726@example.com
+[2026-01-05 17:42:19] INFO  Log - [STEP END] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:42:19.493
+[2026-01-05 17:42:19] INFO  Log - [STEP START] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:42:19.493 => driver=EdgeDriver email=nneobm38726@example.com
+[2026-01-05 17:42:20] INFO  Log - [STEP END] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:42:20.277
+[2026-01-05 17:42:20] INFO  Log - [STEP START] the_User_Account_Should_Be_Created_Successfully @ 2026-01-05 17:42:20.278 => driver=EdgeDriver email=nneobm38726@example.com
+[2026-01-05 17:42:20] INFO  Log - [STEP END] the_User_Account_Should_Be_Created_Successfully @ 2026-01-05 17:42:20.317
+[2026-01-05 17:42:20] INFO  Log - ===== END SCENARIO =====
+[2026-01-05 17:42:20] INFO  Log - ===== START SCENARIO: user creates an account with invalid email =====
+[2026-01-05 17:42:22] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:42:24] INFO  Log - [STEP START] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:42:24.862 => driver=EdgeDriver email=nneobm38726@example.com
+[2026-01-05 17:42:25] INFO  Log - [STEP END] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:42:25.888
+[2026-01-05 17:42:25] INFO  Log - [STEP START] the_User_Enters_The_Following_Details @ 2026-01-05 17:42:25.888 => driver=EdgeDriver email=nneobm38726@example.com
+[2026-01-05 17:42:26] INFO  Log - [STEP END] the_User_Enters_The_Following_Details @ 2026-01-05 17:42:26.521
+[2026-01-05 17:42:26] INFO  Log - [STEP START] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:42:26.521 => driver=EdgeDriver email=invalid-email
+[2026-01-05 17:42:26] INFO  Log - [STEP END] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:42:26.583
+[2026-01-05 17:42:26] INFO  Log - [STEP START] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:42:26.583 => driver=EdgeDriver email=invalid-email
+[2026-01-05 17:42:26] INFO  Log - [STEP END] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:42:26.639
+[2026-01-05 17:42:26] INFO  Log - [STEP START] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:42:26.639 => driver=EdgeDriver email=invalid-email
+[2026-01-05 17:42:26] INFO  Log - [STEP END] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:42:26.706
+[2026-01-05 17:42:26] INFO  Log - [STEP START] user_should_see_error_message @ 2026-01-05 17:42:26.706 => driver=EdgeDriver email=invalid-email
+[2026-01-05 17:43:06] INFO  Log - [STEP END] user_should_see_error_message @ 2026-01-05 17:43:06.810
+[2026-01-05 17:43:07] INFO  Log - ===== END SCENARIO =====
+[2026-01-05 17:43:07] INFO  Log - ===== START SCENARIO: Successful login after registering valid credentials =====
+[2026-01-05 17:43:09] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:43:09] INFO  Log - [STEP START] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:43:09.756 => driver=EdgeDriver email=invalid-email
+[2026-01-05 17:43:10] INFO  Log - [STEP END] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-05 17:43:10.083
+[2026-01-05 17:43:10] INFO  Log - [STEP START] the_User_Enters_The_Following_Details @ 2026-01-05 17:43:10.093 => driver=EdgeDriver email=invalid-email
+[2026-01-05 17:43:10] INFO  Log - [STEP END] the_User_Enters_The_Following_Details @ 2026-01-05 17:43:10.742
+[2026-01-05 17:43:10] INFO  Log - [STEP START] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:43:10.742 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:43:10] INFO  Log - [STEP END] the_User_Selects_TheNews_letter_Option @ 2026-01-05 17:43:10.809
+[2026-01-05 17:43:10] INFO  Log - [STEP START] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:43:10.809 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:43:10] INFO  Log - [STEP END] the_User_Accepts_The_PrivacyPolicy @ 2026-01-05 17:43:10.865
+[2026-01-05 17:43:10] INFO  Log - [STEP START] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:43:10.865 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:43:11] INFO  Log - [STEP END] the_User_Clicks_On_The_Continue_Button @ 2026-01-05 17:43:11.613
+[2026-01-05 17:43:11] INFO  Log - [STEP START] the_User_Account_Should_Be_Created_Successfully @ 2026-01-05 17:43:11.613 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:43:11] INFO  Log - [STEP END] the_User_Account_Should_Be_Created_Successfully @ 2026-01-05 17:43:11.646
+[2026-01-05 17:43:11] INFO  Log - [STEP START] user_clicks_logout @ 2026-01-05 17:43:11.647 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:14] INFO  Log - [STEP END] user_clicks_logout @ 2026-01-05 17:44:14.274
+[2026-01-05 17:44:14] INFO  Log - [STEP START] user_should_be_logged_out @ 2026-01-05 17:44:14.275 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:14] INFO  Log - [STEP END] user_should_be_logged_out @ 2026-01-05 17:44:14.296
+[2026-01-05 17:44:14] INFO  Log - [STEP START] userFirstClickOnMyAccount @ 2026-01-05 17:44:14.297 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:14] INFO  Log - [STEP END] userFirstClickOnMyAccount @ 2026-01-05 17:44:14.367
+[2026-01-05 17:44:14] INFO  Log - [STEP START] user_Click_On_LoginOption @ 2026-01-05 17:44:14.368 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:14] INFO  Log - [STEP END] user_Click_On_LoginOption @ 2026-01-05 17:44:14.630
+[2026-01-05 17:44:14] INFO  Log - [STEP START] user_enters_email_and_password @ 2026-01-05 17:44:14.632 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:14] INFO  login - Test Step: enterEmail + enterPassword
+[2026-01-05 17:44:14] INFO  LoginPage - Entering email: xieeeg90093@example.com
+[2026-01-05 17:44:14] INFO  login - Email & password entry done (email=xieeeg90093@example.com)
+[2026-01-05 17:44:14] INFO  Log - [STEP END] user_enters_email_and_password @ 2026-01-05 17:44:14.812
+[2026-01-05 17:44:14] INFO  Log - [STEP START] user_clicks_login @ 2026-01-05 17:44:14.813 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:14] INFO  LoginPage - Clicking Login button
+[2026-01-05 17:44:14] INFO  Log - [STEP END] user_clicks_login @ 2026-01-05 17:44:14.889
+[2026-01-05 17:44:14] INFO  Log - [STEP START] user_should_be_logged_in @ 2026-01-05 17:44:14.890 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:15] INFO  Log - [STEP END] user_should_be_logged_in @ 2026-01-05 17:44:15.658
+[2026-01-05 17:44:16] INFO  Log - ===== END SCENARIO =====
+[2026-01-05 17:44:16] INFO  Log - ===== START SCENARIO: Login with invalid credentials =====
+[2026-01-05 17:44:18] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:44:20] INFO  Log - [STEP START] userFirstClickOnMyAccount @ 2026-01-05 17:44:20.295 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:20] INFO  Log - [STEP END] userFirstClickOnMyAccount @ 2026-01-05 17:44:20.380
+[2026-01-05 17:44:20] INFO  Log - [STEP START] user_Click_On_LoginOption @ 2026-01-05 17:44:20.381 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:20] INFO  Log - [STEP END] user_Click_On_LoginOption @ 2026-01-05 17:44:20.616
+[2026-01-05 17:44:20] INFO  Log - [STEP START] user_enters_email_and_password @ 2026-01-05 17:44:20.617 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:20] INFO  login - Test Step: enterEmail + enterPassword
+[2026-01-05 17:44:20] INFO  LoginPage - Entering email: km@gmail.com
+[2026-01-05 17:44:20] INFO  login - Email & password entry done (email=km@gmail.com)
+[2026-01-05 17:44:20] INFO  Log - [STEP END] user_enters_email_and_password @ 2026-01-05 17:44:20.782
+[2026-01-05 17:44:20] INFO  Log - [STEP START] user_clicks_login @ 2026-01-05 17:44:20.782 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:20] INFO  LoginPage - Clicking Login button
+[2026-01-05 17:44:21] INFO  Log - [STEP END] user_clicks_login @ 2026-01-05 17:44:21.362
+[2026-01-05 17:44:21] INFO  Log - [STEP START] user_should_see_error_message @ 2026-01-05 17:44:21.363 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:21] INFO  Log - [STEP END] user_should_see_error_message @ 2026-01-05 17:44:21.394
+[2026-01-05 17:44:21] INFO  Log - ===== END SCENARIO =====
+[2026-01-05 17:44:21] INFO  Log - ===== START SCENARIO: Login with blank email and password =====
+[2026-01-05 17:44:23] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-05 17:44:24] INFO  Log - [STEP START] userFirstClickOnMyAccount @ 2026-01-05 17:44:24.266 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:24] INFO  Log - [STEP END] userFirstClickOnMyAccount @ 2026-01-05 17:44:24.341
+[2026-01-05 17:44:24] INFO  Log - [STEP START] user_Click_On_LoginOption @ 2026-01-05 17:44:24.341 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:24] INFO  Log - [STEP END] user_Click_On_LoginOption @ 2026-01-05 17:44:24.562
+[2026-01-05 17:44:24] INFO  Log - [STEP START] user_enters_email_and_password @ 2026-01-05 17:44:24.563 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:24] INFO  login - Test Step: enterEmail + enterPassword
+[2026-01-05 17:44:24] INFO  LoginPage - Entering email: 
+[2026-01-05 17:44:24] INFO  login - Email & password entry done (email=)
+[2026-01-05 17:44:24] INFO  Log - [STEP END] user_enters_email_and_password @ 2026-01-05 17:44:24.744
+[2026-01-05 17:44:24] INFO  Log - [STEP START] user_clicks_login @ 2026-01-05 17:44:24.744 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:24] INFO  LoginPage - Clicking Login button
+[2026-01-05 17:44:24] INFO  Log - [STEP END] user_clicks_login @ 2026-01-05 17:44:24.822
+[2026-01-05 17:44:24] INFO  Log - [STEP START] user_should_see_error_message @ 2026-01-05 17:44:24.822 => driver=EdgeDriver email=xieeeg90093@example.com
+[2026-01-05 17:44:25] INFO  Log - [STEP END] user_should_see_error_message @ 2026-01-05 17:44:25.645
+[2026-01-05 17:44:25] INFO  Log - ===== END SCENARIO =====
+[2026-01-06 11:21:09] INFO  Log - ===== START SCENARIO: User creates an account with valid credentials =====
+[2026-01-06 11:21:13] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-06 11:21:15] INFO  Log - [STEP START] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-06 11:21:15.668 => driver=EdgeDriver email=null
+[2026-01-06 11:21:16] INFO  Log - [STEP END] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-06 11:21:16.336
+[2026-01-06 11:21:16] INFO  Log - [STEP START] the_User_Enters_The_Following_Details @ 2026-01-06 11:21:16.336 => driver=EdgeDriver email=null
+[2026-01-06 11:21:17] INFO  Log - [STEP END] the_User_Enters_The_Following_Details @ 2026-01-06 11:21:17.451
+[2026-01-06 11:21:17] INFO  Log - [STEP START] the_User_Selects_TheNews_letter_Option @ 2026-01-06 11:21:17.451 => driver=EdgeDriver email=huffmo76336@example.com
+[2026-01-06 11:21:17] INFO  Log - [STEP END] the_User_Selects_TheNews_letter_Option @ 2026-01-06 11:21:17.544
+[2026-01-06 11:21:17] INFO  Log - [STEP START] the_User_Accepts_The_PrivacyPolicy @ 2026-01-06 11:21:17.544 => driver=EdgeDriver email=huffmo76336@example.com
+[2026-01-06 11:21:17] INFO  Log - [STEP END] the_User_Accepts_The_PrivacyPolicy @ 2026-01-06 11:21:17.618
+[2026-01-06 11:21:17] INFO  Log - [STEP START] the_User_Clicks_On_The_Continue_Button @ 2026-01-06 11:21:17.620 => driver=EdgeDriver email=huffmo76336@example.com
+[2026-01-06 11:21:18] INFO  Log - [STEP END] the_User_Clicks_On_The_Continue_Button @ 2026-01-06 11:21:18.721
+[2026-01-06 11:21:18] INFO  Log - [STEP START] the_User_Account_Should_Be_Created_Successfully @ 2026-01-06 11:21:18.721 => driver=EdgeDriver email=huffmo76336@example.com
+[2026-01-06 11:21:18] INFO  Log - [STEP END] the_User_Account_Should_Be_Created_Successfully @ 2026-01-06 11:21:18.777
+[2026-01-06 11:21:19] INFO  Log - ===== END SCENARIO =====
+[2026-01-06 11:21:19] INFO  Log - ===== START SCENARIO: user creates an account with invalid email =====
+[2026-01-06 11:21:20] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-06 11:21:21] INFO  Log - [STEP START] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-06 11:21:21.758 => driver=EdgeDriver email=huffmo76336@example.com
+[2026-01-06 11:21:22] INFO  Log - [STEP END] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-06 11:21:22.365
+[2026-01-06 11:21:22] INFO  Log - [STEP START] the_User_Enters_The_Following_Details @ 2026-01-06 11:21:22.365 => driver=EdgeDriver email=huffmo76336@example.com
+[2026-01-06 11:21:23] INFO  Log - [STEP END] the_User_Enters_The_Following_Details @ 2026-01-06 11:21:23.147
+[2026-01-06 11:21:23] INFO  Log - [STEP START] the_User_Selects_TheNews_letter_Option @ 2026-01-06 11:21:23.147 => driver=EdgeDriver email=invalid-email
+[2026-01-06 11:21:23] INFO  Log - [STEP END] the_User_Selects_TheNews_letter_Option @ 2026-01-06 11:21:23.380
+[2026-01-06 11:21:23] INFO  Log - [STEP START] the_User_Accepts_The_PrivacyPolicy @ 2026-01-06 11:21:23.380 => driver=EdgeDriver email=invalid-email
+[2026-01-06 11:21:23] INFO  Log - [STEP END] the_User_Accepts_The_PrivacyPolicy @ 2026-01-06 11:21:23.472
+[2026-01-06 11:21:23] INFO  Log - [STEP START] the_User_Clicks_On_The_Continue_Button @ 2026-01-06 11:21:23.472 => driver=EdgeDriver email=invalid-email
+[2026-01-06 11:21:23] INFO  Log - [STEP END] the_User_Clicks_On_The_Continue_Button @ 2026-01-06 11:21:23.563
+[2026-01-06 11:21:23] INFO  Log - [STEP START] user_should_see_error_message @ 2026-01-06 11:21:23.563 => driver=EdgeDriver email=invalid-email
+[2026-01-06 11:22:03] INFO  Log - [STEP END] user_should_see_error_message @ 2026-01-06 11:22:03.762
+[2026-01-06 11:22:04] INFO  Log - ===== END SCENARIO =====
+[2026-01-06 11:22:04] INFO  Log - ===== START SCENARIO: Successful login after registering valid credentials =====
+[2026-01-06 11:22:08] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-06 11:22:09] INFO  Log - [STEP START] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-06 11:22:09.064 => driver=EdgeDriver email=invalid-email
+[2026-01-06 11:22:09] INFO  Log - [STEP END] the_User_Navigates_To_The_RegistrationPage_Of_The_Application @ 2026-01-06 11:22:09.500
+[2026-01-06 11:22:09] INFO  Log - [STEP START] the_User_Enters_The_Following_Details @ 2026-01-06 11:22:09.500 => driver=EdgeDriver email=invalid-email
+[2026-01-06 11:22:10] INFO  Log - [STEP END] the_User_Enters_The_Following_Details @ 2026-01-06 11:22:10.448
+[2026-01-06 11:22:10] INFO  Log - [STEP START] the_User_Selects_TheNews_letter_Option @ 2026-01-06 11:22:10.449 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:22:10] INFO  Log - [STEP END] the_User_Selects_TheNews_letter_Option @ 2026-01-06 11:22:10.543
+[2026-01-06 11:22:10] INFO  Log - [STEP START] the_User_Accepts_The_PrivacyPolicy @ 2026-01-06 11:22:10.544 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:22:10] INFO  Log - [STEP END] the_User_Accepts_The_PrivacyPolicy @ 2026-01-06 11:22:10.620
+[2026-01-06 11:22:10] INFO  Log - [STEP START] the_User_Clicks_On_The_Continue_Button @ 2026-01-06 11:22:10.621 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:22:11] INFO  Log - [STEP END] the_User_Clicks_On_The_Continue_Button @ 2026-01-06 11:22:11.462
+[2026-01-06 11:22:11] INFO  Log - [STEP START] the_User_Account_Should_Be_Created_Successfully @ 2026-01-06 11:22:11.462 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:22:11] INFO  Log - [STEP END] the_User_Account_Should_Be_Created_Successfully @ 2026-01-06 11:22:11.517
+[2026-01-06 11:22:11] INFO  Log - [STEP START] user_clicks_logout @ 2026-01-06 11:22:11.520 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:13] INFO  Log - [STEP END] user_clicks_logout @ 2026-01-06 11:23:13.376
+[2026-01-06 11:23:13] INFO  Log - [STEP START] user_should_be_logged_out @ 2026-01-06 11:23:13.376 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:13] INFO  Log - [STEP END] user_should_be_logged_out @ 2026-01-06 11:23:13.395
+[2026-01-06 11:23:13] INFO  Log - [STEP START] userFirstClickOnMyAccount @ 2026-01-06 11:23:13.395 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:13] INFO  Log - [STEP END] userFirstClickOnMyAccount @ 2026-01-06 11:23:13.464
+[2026-01-06 11:23:13] INFO  Log - [STEP START] user_Click_On_LoginOption @ 2026-01-06 11:23:13.465 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:13] INFO  Log - [STEP END] user_Click_On_LoginOption @ 2026-01-06 11:23:13.696
+[2026-01-06 11:23:13] INFO  Log - [STEP START] user_enters_email_and_password @ 2026-01-06 11:23:13.698 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:13] INFO  login - Test Step: enterEmail + enterPassword
+[2026-01-06 11:23:13] INFO  LoginPage - Entering email: pltfro29500@example.com
+[2026-01-06 11:23:13] INFO  login - Email & password entry done (email=pltfro29500@example.com)
+[2026-01-06 11:23:13] INFO  Log - [STEP END] user_enters_email_and_password @ 2026-01-06 11:23:13.912
+[2026-01-06 11:23:13] INFO  Log - [STEP START] user_clicks_login @ 2026-01-06 11:23:13.914 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:13] INFO  LoginPage - Clicking Login button
+[2026-01-06 11:23:13] INFO  Log - [STEP END] user_clicks_login @ 2026-01-06 11:23:13.986
+[2026-01-06 11:23:13] INFO  Log - [STEP START] user_should_be_logged_in @ 2026-01-06 11:23:13.987 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:14] INFO  Log - [STEP END] user_should_be_logged_in @ 2026-01-06 11:23:14.666
+[2026-01-06 11:23:14] INFO  Log - ===== END SCENARIO =====
+[2026-01-06 11:23:14] INFO  Log - ===== START SCENARIO: Login with invalid credentials =====
+[2026-01-06 11:23:17] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-06 11:23:18] INFO  Log - [STEP START] userFirstClickOnMyAccount @ 2026-01-06 11:23:18.653 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:18] INFO  Log - [STEP END] userFirstClickOnMyAccount @ 2026-01-06 11:23:18.744
+[2026-01-06 11:23:18] INFO  Log - [STEP START] user_Click_On_LoginOption @ 2026-01-06 11:23:18.746 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:19] INFO  Log - [STEP END] user_Click_On_LoginOption @ 2026-01-06 11:23:19.036
+[2026-01-06 11:23:19] INFO  Log - [STEP START] user_enters_email_and_password @ 2026-01-06 11:23:19.036 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:19] INFO  login - Test Step: enterEmail + enterPassword
+[2026-01-06 11:23:19] INFO  LoginPage - Entering email: km@gmail.com
+[2026-01-06 11:23:19] INFO  login - Email & password entry done (email=km@gmail.com)
+[2026-01-06 11:23:19] INFO  Log - [STEP END] user_enters_email_and_password @ 2026-01-06 11:23:19.213
+[2026-01-06 11:23:19] INFO  Log - [STEP START] user_clicks_login @ 2026-01-06 11:23:19.213 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:19] INFO  LoginPage - Clicking Login button
+[2026-01-06 11:23:19] INFO  Log - [STEP END] user_clicks_login @ 2026-01-06 11:23:19.893
+[2026-01-06 11:23:19] INFO  Log - [STEP START] user_should_see_error_message @ 2026-01-06 11:23:19.894 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:19] INFO  Log - [STEP END] user_should_see_error_message @ 2026-01-06 11:23:19.911
+[2026-01-06 11:23:20] INFO  Log - ===== END SCENARIO =====
+[2026-01-06 11:23:20] INFO  Log - ===== START SCENARIO: Login with blank email and password =====
+[2026-01-06 11:23:22] INFO  Log - Screenshots will be written to: D:\for_Automation\cucumberProject\screenshots
+[2026-01-06 11:23:22] INFO  Log - [STEP START] userFirstClickOnMyAccount @ 2026-01-06 11:23:22.881 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:22] INFO  Log - [STEP END] userFirstClickOnMyAccount @ 2026-01-06 11:23:22.973
+[2026-01-06 11:23:22] INFO  Log - [STEP START] user_Click_On_LoginOption @ 2026-01-06 11:23:22.974 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:23] INFO  Log - [STEP END] user_Click_On_LoginOption @ 2026-01-06 11:23:23.212
+[2026-01-06 11:23:23] INFO  Log - [STEP START] user_enters_email_and_password @ 2026-01-06 11:23:23.212 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:23] INFO  login - Test Step: enterEmail + enterPassword
+[2026-01-06 11:23:23] INFO  LoginPage - Entering email: 
+[2026-01-06 11:23:23] INFO  login - Email & password entry done (email=)
+[2026-01-06 11:23:23] INFO  Log - [STEP END] user_enters_email_and_password @ 2026-01-06 11:23:23.393
+[2026-01-06 11:23:23] INFO  Log - [STEP START] user_clicks_login @ 2026-01-06 11:23:23.395 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:23] INFO  LoginPage - Clicking Login button
+[2026-01-06 11:23:24] INFO  Log - [STEP END] user_clicks_login @ 2026-01-06 11:23:24.078
+[2026-01-06 11:23:24] INFO  Log - [STEP START] user_should_see_error_message @ 2026-01-06 11:23:24.078 => driver=EdgeDriver email=pltfro29500@example.com
+[2026-01-06 11:23:24] INFO  Log - [STEP END] user_should_see_error_message @ 2026-01-06 11:23:24.103
+[2026-01-06 11:23:24] INFO  Log - ===== END SCENARIO =====
